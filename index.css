@@ -1,0 +1,35 @@
+body {
+  color: black;
+  background:#88bad5;
+  font-size: 18px;
+  font-family: sans-serif;
+}
+
+
+.image-text {
+    display: grid;                   
+    grid-template-columns: 1fr 2fr;  
+    gap: 24px;                      
+    align-items: center;             
+    margin: 24px 0;                  
+}
+
+
+.image-text img {
+    width: 100%;    
+    height: auto;    
+    display: block;  
+}
+
+
+.image-text p {
+    margin: 0;        
+    line-height: 1.5; 
+}
+
+
+@media (max-width: 600px) {
+    .image-text {
+        grid-template-columns: 1fr;
+    }
+}
